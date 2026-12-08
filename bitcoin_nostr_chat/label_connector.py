@@ -30,7 +30,7 @@
 import logging
 from typing import cast
 
-from bitcoin_qr_tools.data import Data, DataType
+from bitcoin_safe_lib.bitcoin_data.data import Data, DataType
 from bitcoin_safe_lib.gui.qt.signal_tracker import SignalProtocol, SignalTracker
 from nostr_sdk import PublicKey
 from PyQt6.QtCore import QObject, pyqtSignal

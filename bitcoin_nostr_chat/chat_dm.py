@@ -33,7 +33,7 @@ import logging
 from datetime import datetime
 
 import bdkpython as bdk
-from bitcoin_qr_tools.data import Data
+from bitcoin_safe_lib.bitcoin_data.data import Data
 from nostr_sdk import Event, PublicKey
 
 from bitcoin_nostr_chat import DEFAULT_USE_COMPRESSION

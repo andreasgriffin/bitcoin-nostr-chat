@@ -4,7 +4,7 @@ from collections import deque
 from datetime import datetime
 
 import bdkpython as bdk
-from bitcoin_qr_tools.data import DataType
+from bitcoin_safe_lib.bitcoin_data.data import DataType
 from nostr_sdk import EventId, Keys
 from PyQt6.QtCore import QObject, QRect, QSize, Qt, pyqtSignal
 from PyQt6.QtGui import QIcon, QImage

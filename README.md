@@ -167,7 +167,7 @@ Message content:
   }
   ````
 
-- ##### Other data types see [here](https://github.com/andreasgriffin/bitcoin-qr-tools/blob/afc9d6c552838d02e48f02abe69905116d372a5d/bitcoin_qr_tools/data.py#L33) and the serialization [here](https://github.com/andreasgriffin/bitcoin-qr-tools/blob/afc9d6c552838d02e48f02abe69905116d372a5d/bitcoin_qr_tools/data.py#L774)
+- ##### Other data types see [here](https://github.com/andreasgriffin/bitcoin-safe-lib/blob/main/bitcoin_safe_lib/bitcoin_data/data.py#L35) and the serialization [here](https://github.com/andreasgriffin/bitcoin-safe-lib/blob/main/bitcoin_safe_lib/bitcoin_data/data.py#L790)
 
 
 

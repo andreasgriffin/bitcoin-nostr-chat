@@ -33,8 +33,8 @@ from datetime import datetime
 from typing import Any, Coroutine, Generic
 
 import bdkpython as bdk
-from bitcoin_qr_tools.data import DataType
 from bitcoin_safe_lib.async_tools.loop_in_thread import LoopInThread
+from bitcoin_safe_lib.bitcoin_data.data import DataType
 from bitcoin_safe_lib.gui.qt.signal_tracker import SignalProtocol
 from nostr_sdk import EventId, Keys, PublicKey, make_private_msg
 from PyQt6.QtCore import QObject
