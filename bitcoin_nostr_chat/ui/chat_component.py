@@ -32,7 +32,7 @@ import sys
 from datetime import datetime, timedelta
 from typing import cast
 
-from bitcoin_qr_tools.data import Data
+from bitcoin_safe_lib.bitcoin_data.data import Data
 from bitcoin_safe_lib.gui.qt.signal_tracker import SignalProtocol
 from bitcoin_safe_lib.util import insert_invisible_spaces_for_wordwrap
 from PyQt6.QtCore import QPoint, QRect, QSize, Qt, pyqtSignal
